@@ -1,7 +1,7 @@
 {
   "name": "Payment Approval",
   "shortName": "Payment",
-  "live": "https://humuhumu33.github.io/prism-qualify-payment/",
+  "live": "https://trinityinvestor.github.io/prism-qualify-payment/",
   "purpose": "Decides approved or refused from role, amount and limit. Send role, amount or limit, separated by spaces; it answers approved or refused, and invalid request for anything else.",
   "inputLabel": "Request: role amount limit",
   "placeholder": "manager 0 0",
@@ -88,13 +88,13 @@
   "attestations": {
     "proof": {
       "id": "not recorded: the proof ran in the SDK image, not on the UOR MCP server",
-      "url": "https://github.com/humuhumu33/prism-qualify-payment/actions/workflows/bootstrap.yml"
+      "url": "https://github.com/trinityinvestor/prism-qualify-payment/actions/workflows/bootstrap.yml"
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-qualify-payment/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-qualify-payment/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-qualify-payment",
-  "report": "https://github.com/humuhumu33/prism-qualify-payment/blob/main/TEMPLATE-VERIFICATION.md"
+  "repository": "https://github.com/trinityinvestor/prism-qualify-payment",
+  "report": "https://github.com/trinityinvestor/prism-qualify-payment/blob/main/TEMPLATE-VERIFICATION.md"
 }
